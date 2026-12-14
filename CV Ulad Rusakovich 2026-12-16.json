@@ -1,0 +1,38 @@
+{
+"name" : "Uladzimir Rusakovich",
+"phoneNumber" : "+375297698064",
+"email" : "ulad.rusakovich@gmail.com",
+"linkedin" : "https://www.linkedin.com/in/uladzimir-rusakovich-875772135/",
+"experience" : [
+{
+"company" : "Zviazda",
+"position" : "secretary",
+"range" : "2023-2024"
+}
+],
+"education" : [
+{
+"name" : "BSU",
+"specialization" : "enterpreter",
+"graduationYear" : "2009"
+}
+],
+"location" : "Mahilyow",
+"portfolio" : "https://1drv.ms/b/s!Apku9dNcNG94hUyFAezS6vnm8cuF",
+"courses" : [
+{
+"name" : "Testing. Entry level",
+"year" : "2026"
+}
+],
+"languages" : [
+{
+"name" : "belarusian",
+"level" : "native"
+},
+{
+"name" : "english",
+"level" : "B1 (intermediate)"
+}
+]
+}
